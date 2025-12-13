@@ -65,18 +65,18 @@ export default function TravelCard() {
           </div>
 
           <div className="flex items-center justify-between">
-            <p className="text-[20px] font-normal text-black font-['Montserrat'] leading-none tracking-normal">{card.title}</p>
-            <span className="flex items-center gap-1 text-[20px] font-normal text-black font-['Montserrat'] leading-none tracking-normal">
+            <p className="text-[20px] font-normal text-black dark:text-white font-['Montserrat'] leading-none tracking-normal">{card.title}</p>
+            <span className="flex items-center gap-1 text-[20px] font-normal text-black dark:text-white font-['Montserrat'] leading-none tracking-normal">
               ★ {card.rating}
             </span>
           </div>
 
-          <p className="text-[16px] font-semibold text-black font-['Montserrat'] leading-none tracking-normal">{card.price}$</p>
+          <p className="text-[16px] font-semibold text-black dark:text-white font-['Montserrat'] leading-none tracking-normal">{card.price}$</p>
 
           {hoveredIndex === index && (
             <div className="flex items-center justify-between gap-4 animate-fadeIn">
-              <p className="text-[14px] font-semibold text-[#484C4F] font-['Montserrat'] leading-tight tracking-normal line-clamp-2 flex-1">{card.description}</p>
-              <button className="px-8 py-3 bg-black text-white rounded-full font-semibold hover:bg-gray-800 transition-colors text-[16px] font-['Montserrat'] shrink-0">
+              <p className="text-[14px] font-semibold text-[#484C4F] dark:text-gray-300 font-['Montserrat'] leading-tight tracking-normal line-clamp-2 flex-1">{card.description}</p>
+              <button className="px-8 py-3 bg-black dark:bg-white text-white dark:text-black rounded-full font-semibold hover:bg-gray-800 dark:hover:bg-gray-200 transition-colors text-[16px] font-['Montserrat'] shrink-0">
                 Book
               </button>
             </div>

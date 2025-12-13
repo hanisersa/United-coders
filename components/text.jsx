@@ -2,7 +2,7 @@
 export default function CommunityDescription() {
   return (
     <div 
-      className="text-center w-[515px] mt-[20px]"
+      className="text-center w-[515px] mt-[20px] text-[#1E1E1E] dark:text-gray-300"
       style={{
         fontFamily: 'Montserrat, sans-serif',
         fontWeight: 400,
@@ -10,7 +10,6 @@ export default function CommunityDescription() {
         fontSize: '16px',
         lineHeight: '129%',
         letterSpacing: '8%',
-        color: '#1E1E1E',
         textAlign: 'center',
       }}
     >

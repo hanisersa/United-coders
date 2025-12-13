@@ -52,12 +52,12 @@ export default function FanCards() {
     };
 
     return (
-        <div className="relative w-full min-h-[900px] flex flex-col items-center justify-center py-10 bg-gray-50">
+        <div className="relative w-full min-h-[900px] flex flex-col items-center justify-center py-10 bg-gray-50 dark:bg-black">
             {/* Title */}
             <div className="mb-20">
-                <h1 className="font-bebas text-[48px] font-semibold leading-[96%] tracking-[0.08em] text-center text-black">
+                <h1 className="font-bebas text-[48px] font-semibold leading-[96%] tracking-[0.08em] text-center text-black dark:text-white">
                     TOP DESTINATIONS
-                    <div className="w-40 h-[3px] bg-black mx-auto mt-2"></div>
+                    <div className="w-40 h-[3px] bg-black dark:bg-white mx-auto mt-2"></div>
                 </h1>
             </div>
 
@@ -114,14 +114,14 @@ export default function FanCards() {
                 ))}
                 
                 {/* Text overlay card */}
-                <div className="absolute bottom-8 left-8 bg-white/95 backdrop-blur-sm rounded-[24px] p-10 max-w-[700px] shadow-xl">
-                    <h2 className="font-bebas text-[40px] font-semibold leading-[100%] tracking-[0em] uppercase text-black">
+                <div className="absolute bottom-8 left-8 bg-white/95 dark:bg-black/95 backdrop-blur-sm rounded-[24px] p-10 max-w-[700px] shadow-xl">
+                    <h2 className="font-bebas text-[40px] font-semibold leading-[100%] tracking-[0em] uppercase text-black dark:text-white">
                         {images[selectedIndex].title}
                     </h2>
-                    <p className="text-[20px] font-bold mb-4 text-gray-900">
+                    <p className="text-[20px] font-bold mb-4 text-gray-900 dark:text-gray-100">
                         "{images[selectedIndex].quote}"
                     </p>
-                    <p className="text-[15px] text-gray-700 leading-relaxed">
+                    <p className="text-[15px] text-gray-700 dark:text-gray-300 leading-relaxed">
                         {images[selectedIndex].body}
                     </p>
                 </div>
