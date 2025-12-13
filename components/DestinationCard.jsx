@@ -18,26 +18,26 @@ export default function Destination() {
     <div className="max-w-6xl mx-auto my-10">
       {/* title + line */}
       <div className="flex items-center gap-5 mb-10">
-        <h1 className="text-[48px]" style={{ fontFamily: 'Bebas Neue' }}>
+        <h1 className="text-[48px] dark:text-white" style={{ fontFamily: 'Bebas Neue' }}>
           Other Destinations
         </h1>
-        <div className="flex-1 border-t border-gray-300"></div>
+        <div className="flex-1 border-t border-gray-300 dark:border-gray-700"></div>
       </div>
 
       {/* cards */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
         {destinations.map((item) => (
-          <div key={item.id} className="rounded-[24px] border overflow-hidden bg-white">
+          <div key={item.id} className="rounded-[24px] border border-gray-200 dark:border-gray-800 overflow-hidden bg-white dark:bg-[#0a0a0a]">
             <div className="relative h-[220px]">
               <Image src={item.image} alt={item.title} fill className="object-cover" />
             </div>
 
             <div className="p-5">
-              <h2 className="font-semibold">{item.title}</h2>
-              <p className="text-gray-500 text-sm mt-2">
+              <h2 className="font-semibold dark:text-white">{item.title}</h2>
+              <p className="text-gray-500 dark:text-gray-400 text-sm mt-2">
                 Embark on a guided adventure to Elephant Jungle...
               </p>
-              <div className="flex justify-between mt-4">
+              <div className="flex justify-between mt-4 dark:text-gray-300">
                 <span>⭐ 5 (1)</span>
                 <span>from <b>$50</b></span>
               </div>

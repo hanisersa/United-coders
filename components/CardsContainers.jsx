@@ -28,7 +28,7 @@ const CardsContainer = () => {
     <div className="flex flex-col items-center justify-center w-full mb-[20px]">
       
       {/* Container */}
-      <div className="relative h-[360px] w-full max-w-[1142px] flex items-center justify-center [perspective:1000px]">
+      <div className="relative h-[360px] w-full max-w-[1142px] flex items-center justify-center" style={{ perspective: '1000px' }}>
         {cardsData.map((card, index) => {
           const offset = index - currentIndex;
           const absOffset = Math.abs(offset);

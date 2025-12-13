@@ -5,7 +5,7 @@
 
 import { useState } from 'react';
 import Image from 'next/image';
-import Women from '../Frames/Women.jpg';
+import Women from '../app/Frames/Women.jpg';
 
 // --------------------------------------------
 // Styles data
@@ -13,19 +13,19 @@ import Women from '../Frames/Women.jpg';
 const cardColors = [
   'bg-black',
   'bg-indigo-400',
-  'bg-gray-50',
-  'bg-indigo-100',
-  'bg-gray-50',
-  'bg-lime-300',
+  'bg-gray-50 dark:bg-gray-800',
+  'bg-indigo-100 dark:bg-indigo-900',
+  'bg-gray-50 dark:bg-gray-800',
+  'bg-lime-300 dark:bg-lime-700',
 ];
 
 const textColors = [
   'text-white',
   'text-white',
-  'text-black',
-  'text-blue-600',
-  'text-black',
-  'text-black',
+  'text-black dark:text-white',
+  'text-blue-600 dark:text-blue-300',
+  'text-black dark:text-white',
+  'text-black dark:text-white',
 ];
 
 const starColors = [
@@ -34,7 +34,7 @@ const starColors = [
   'text-indigo-400',
   'text-indigo-400',
   'text-indigo-400',
-  'text-black',
+  'text-black dark:text-yellow-400',
 ];
 
 // --------------------------------------------
@@ -91,7 +91,7 @@ export default function Card() {
   const [isHovered, setIsHovered] = useState(false);
 
   return (
-    <div className="min-h-screen bg-white py-20 flex justify-center items-center">
+    <div className="min-h-screen bg-white dark:bg-black py-20 flex justify-center items-center">
       {/* CONTAINER (hover here) */}
       <div
         className="relative w-full max-w-6xl h-screen"
@@ -131,9 +131,9 @@ export default function Card() {
               {/* Separator line (half-width, dynamic color) */}
               <div
                 className={`border-b mb-4 w-1/2 mx-0 ${
-                  textColors[index] === 'text-white'
+                  textColors[index].includes('text-white')
                     ? 'border-white'
-                    : 'border-black'
+                    : 'border-black dark:border-white'
                 }`}
               />
 
