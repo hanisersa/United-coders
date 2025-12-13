@@ -27,3 +27,18 @@ export default function RootLayout({ children }) {
     </html>
   );
 }
+import { Bebas_Neue } from 'next/font/google'
+
+const bebasNeue = Bebas_Neue({ 
+  weight: '400',
+  subsets: ['latin'] 
+})
+
+import { Montserrat } from 'next/font/google'
+
+const montserrat = Montserrat({ 
+  subsets: ['latin'],
+  weight: ['500']
+})
+
+
