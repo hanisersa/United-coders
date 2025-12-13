@@ -8,18 +8,15 @@ import Offer from '../app/component/OfferCard'
 import Dest from '../app/component/DestinationCard'
 export default function Home() {
   return (
-   
+   <>
        <div>
         <Nav/>
           <SearchBar />
           <Offer/>
           <Dest/>
-       </div>     
-     
-  
-    <>
+       </div>  
       <Header />
       <TestimonialCards />
-    </>
+</>
   );
 }
